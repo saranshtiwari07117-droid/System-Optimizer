@@ -1,0 +1,4 @@
+<resources>
+    <string name="app_name">System Optimizer</string>
+    <string name="accessibility_desc">Allows app to perform automated gestures.</string>
+</resources>
